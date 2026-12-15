@@ -1,0 +1,7 @@
+{
+    "name": "Launch Edge",
+    "request": "Launch",
+    "type": "msedge",
+    "url": "http://localhost:4200",
+    "webRoot": "${workspaceFolder}"
+}
